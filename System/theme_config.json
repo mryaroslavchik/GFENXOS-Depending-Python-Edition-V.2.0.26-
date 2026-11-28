@@ -1,0 +1,12 @@
+{
+  "theme": "dark",
+  "wallpaper": null,
+  "accent": "#113f64",
+  "custom_bg": "#1e1e1e",
+  "custom_taskbar": "#730e8c",
+  "icon_size": "normal",
+  "taskbar_height": 64,
+  "autostart": [
+    "Терминал"
+  ]
+}
